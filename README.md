@@ -9,7 +9,7 @@
 **[https://github.com/ramonde-lee/autoEPG/releases/latest/download/epg.xml.gz](https://github.com/ramonde-lee/autoEPG/releases/latest/download/epg.xml.gz)**
 
 <!-- UPDATE_TIME_START -->
-**最后更新完成时间：2026-12-15 20:45:18 CST**
+**最后更新完成时间：2026-12-16 15:45:02 CST**
 <!-- UPDATE_TIME_END -->
 
 当天 Latest 同时提供两个固定入口，按需要选择：
